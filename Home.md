@@ -1,1 +1,1 @@
-Welcome to the Livox wiki!
+Welcome to the release wiki!
