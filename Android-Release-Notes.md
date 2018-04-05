@@ -1,3 +1,6 @@
+# **April 5, 2018**
+### version: 4.4.91 build: 285
+* fixed when selecting an item with media options enabled and contains sublevels, the sublevels would not open
 # **April 3, 2018**
 ### version: 4.4.90 build: 284
 * fixed issue with playing more than one video
